@@ -140,11 +140,4 @@ data/
   fuel_prices.csv        source data (as provided)
 ```
 
-## Still TODO before submitting to Spotter
 
-- [ ] Push this to a public (or shared-access) GitHub repo
-- [ ] Record a ≤5 min Loom: hit the endpoint in Postman with a couple of
-      routes (e.g. a short one with 0 stops, a long one like
-      Los Angeles, CA → New York, NY with multiple stops), then walk
-      through `views.py` → `station_matcher.py` → `fuel_optimizer.py`
-- [ ] Reply to Ena's email with the GitHub link + Loom link
