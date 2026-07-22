@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "Fuel Route API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Route: Chicago -> Dallas (place names)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"start\": \"Chicago, IL\", \"finish\": \"Dallas, TX\"}"
+        },
+        "url": {"raw": "http://localhost:8000/api/route/", "host": ["localhost"], "port": "8000", "path": ["api", "route", ""]}
+      }
+    },
+    {
+      "name": "Route: LA -> NYC (long, multiple stops)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"start\": {\"lat\": 34.0522, \"lon\": -118.2437}, \"finish\": {\"lat\": 40.7128, \"lon\": -74.0060}}"
+        },
+        "url": {"raw": "http://localhost:8000/api/route/", "host": ["localhost"], "port": "8000", "path": ["api", "route", ""]}
+      }
+    },
+    {
+      "name": "Route: short trip, no stops needed",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"start\": \"Austin, TX\", \"finish\": \"San Antonio, TX\"}"
+        },
+        "url": {"raw": "http://localhost:8000/api/route/", "host": ["localhost"], "port": "8000", "path": ["api", "route", ""]}
+      }
+    }
+  ]
+}
